@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Left emerald split pill -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M28,38 L50,38 C52.2,38 54,39.8 54,42 L54,66 C54,68.2 52.2,70 50,70 L28,70 C25.8,70 24,68.2 24,66 L24,42 C24,39.8 25.8,38 28,38 Z" />
+    <!-- Right cyan split pill -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M58,38 L80,38 C82.2,38 84,39.8 84,42 L84,66 C84,68.2 82.2,70 80,70 L58,70 C55.8,70 54,68.2 54,66 L54,42 C54,39.8 55.8,38 58,38 Z" />
+    <!-- Crisp diagonal split divider -->
+    <path
+        android:strokeColor="#0B0E14"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M62,28 L46,80" />
+</vector>

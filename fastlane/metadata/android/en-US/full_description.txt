@@ -1,0 +1,8 @@
+SplitZero is a fast, 100% offline, zero-account group expense and bill splitter built by DigiRevLabs as a free open-source alternative to paywalled Splitwise.
+
+Features:
+- Unlimited groups and unlimited daily expenses with zero paywalls or login walls
+- Exact integer-cent Equal and Weighted Shares splitting with zero rounding drift
+- Minimal-transfer debt simplification showing exactly who pays whom
+- 1-tap WhatsApp / plain-text summary sharing and clipboard copy
+- Requests zero INTERNET permissions, contains zero ads, and runs 100% offline
