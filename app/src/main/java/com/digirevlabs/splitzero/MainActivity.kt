@@ -29,8 +29,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
@@ -42,15 +40,15 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.viewmodel.compose.viewModel
 
-private val BgObsidian = Color(0xFF0B0E14)
-private val SurfaceCard = Color(0xFF141923)
-private val SurfaceElevated = Color(0xFF1B2230)
-private val BorderSubtle = Color(0x18FFFFFF)
-private val TextPrimary = Color(0xFFF2F5FA)
-private val TextMuted = Color(0xFF919EB4)
-private val MintEmerald = Color(0xFF10B981)
-private val ElectricCyan = Color(0xFF00E5FF)
-private val WarmAmber = Color(0xFFF59E0B)
+private val BgObsidian = Color(0xFF09090B)
+private val SurfaceCard = Color(0xFF111114)
+private val SurfaceElevated = Color(0xFF18181C)
+private val BorderSubtle = Color(0x14FFFFFF)
+private val TextPrimary = Color(0xFFFAFAFA)
+private val TextMuted = Color(0xFFA1A1AA)
+private val MintEmerald = Color(0xFF34D399)
+private val ElectricCyan = Color(0xFF22D3EE)
+private val WarmAmber = Color(0xFFE5A443)
 private val SoftRose = Color(0xFFF87171)
 
 private val Currencies = listOf("$", "€", "£", "₹", "¥", "CA$", "A$")
@@ -90,13 +88,7 @@ fun SplitZeroApp(vm: SplitZeroViewModel = viewModel()) {
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(
-                Brush.radialGradient(
-                    colors = listOf(MintEmerald.copy(alpha = 0.13f), BgObsidian),
-                    center = Offset(540f, 120f),
-                    radius = 900f
-                )
-            )
+            .background(BgObsidian)
     ) {
         if (selectedGroup != null) {
             GroupDetailScreen(
